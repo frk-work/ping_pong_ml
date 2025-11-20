@@ -1,0 +1,6 @@
+numpy
+torch
+gym
+pybullet
+tensorboard
+matplotlib

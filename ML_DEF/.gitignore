@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE and editors
+.vscode/
+.idea/
+
+# Logs and outputs
+runs/
+events.out.tfevents*
+*.log
+.tensorboard-info/
+
+# Data and models (keep out of repo; use Git LFS or external storage)
+data/
+models/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.npy
+*.npz
+
+# Misc
+__MACOSX/
+Thumbs.db
+desktop.ini
+
+# Secrets
+.env
+*.pem
+*.key
